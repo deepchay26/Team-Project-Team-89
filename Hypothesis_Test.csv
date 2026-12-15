@@ -1,0 +1,2 @@
+"ChiSquare","DegreesOfFreedom","PValue","DifferencePercentagePoints","CI_LowerPercentagePoints","CI_UpperPercentagePoints","Decision"
+1.35099474450888,1,0.245104289506678,3.92107892107892,-2.43576833391545,10.2779261760733,"Fail to reject H0"
